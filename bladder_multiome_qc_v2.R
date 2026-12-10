@@ -1,6 +1,6 @@
 #Emily Paterson-Rees
 #7-10-2026
-#updated 12-9-2026
+#Updated 12-9-2026
 #bladder processing snrna
 
 ## Script 2 of 2: lineage annotation and per-lineage processing

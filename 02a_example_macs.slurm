@@ -3,7 +3,7 @@
 #SBATCH --job-name=macs
 #SBATCH --array=0-33%9
 #SBATCH --partition=256GBv2
-#SBATCH --time=4:00:00
+#SBATCH --time=6:00:00
 #SBATCH --output=/outs/macs/2026-09-28/macs_%A_%a.log
 #SBATCH --mail-user=name@email.edu
 #SBATCH --mail-type=ALL

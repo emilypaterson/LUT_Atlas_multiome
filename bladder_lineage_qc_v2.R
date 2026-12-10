@@ -1,5 +1,5 @@
 #Bladder lineage processing
-#adapted 12-9-2026
+#Adapted 12-9-2026
 
 ## Script 3 of 3: lineage-specific QC and cleanup
 ## INPUT : per-lineage Seurat objects saved at the end of script 2 (bladder_lineage_processing.R):
